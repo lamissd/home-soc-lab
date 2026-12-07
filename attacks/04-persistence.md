@@ -21,8 +21,6 @@ sudo passwd backdoor
 crontab -l
 ```
 
-Run at [fill in exact time from `date`].
-
 ## Result
 
 ![New backdoor user created](passwordchange.png)
